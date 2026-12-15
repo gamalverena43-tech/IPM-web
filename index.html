@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I.P.M Automation</title>  <!-- الاسم اللي بيظهر في تاب المتصفح -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <!-- =====================================================
+       الشاشة الأولى: واتساب ولا الموقع؟
+       ===================================================== -->
+  <div id="welcome">
+    <div class="welcome-logo"><img src="images/logo.jpg" alt="I.P.M Automation"></div>
+    <h2>Welcome to I.P.M Automation</h2>
+    <div class="welcome-sub">INDUSTRIAL SOLUTIONS</div>
+    <div class="welcome-question">How would you like to continue?</div>
+
+    <!-- زر واتساب: غيّر الرقم (201099239832) والرسالة بعد text= -->
+    <a class="big-btn gold"
+       href="https://wa.me/201099239832?text=Hello I.P.M Automation team, I scanned your QR code at AFROPLAST 2027 and would like to learn more about your services.%0A%0AName:%0ACompany:">
+      <div class="icon">💬</div>
+      <div>
+        <div class="title">Chat on WhatsApp</div>
+        <div class="desc">A ready message is waiting. Just tap send.</div>
+      </div>
+    </a>
+
+    <!-- زر فتح الموقع -->
+    <button class="big-btn dark" type="button" onclick="showMain()">
+      <div class="icon">🌐</div>
+      <div>
+        <div class="title">Explore our website</div>
+        <div class="desc">Services, videos and contact details</div>
+      </div>
+    </button>
+  </div>
+
+
+  <!-- =====================================================
+       الصفحة الرئيسية
+       ===================================================== -->
+  <div class="main">
+
+    <!-- اللوجو والعنوان -->
+    <div class="logo"><img src="images/logo.jpg" alt="I.P.M Automation"></div>
+    <h1>I.P.M Automation</h1>
+    <div class="subtitle">INDUSTRIAL SOLUTIONS</div>
+    <div class="tagline">We're with you every step of the way</div>
+
+    <div class="buttons">
+
+      <!-- ---------- زر 1: Automation (بيتفتح) ---------- -->
+      <div class="btn" onclick="togglePanel(this)">
+        <div class="circle">🤖</div>
+        <div class="text"><b>Automation</b><span>Solutions & Supply Types</span></div>
+        <div class="arrow">›</div>
+      </div>
+      <div class="panel">
+        <div class="panel-content">
+          <div class="panel-title">⚙️ Our Automation Solutions</div>
+          <ul>
+            <li>💻 PLC Programming & Control</li>
+            <li>🖥️ HMI Design & Integration</li>
+            <li>🔄 Inverters — High Efficiency & Reliable Control</li>
+            <li>🎯 Servo & Motors — Motion Control Solutions</li>
+            <li>🗄️ Control Panels — Custom Built Panels</li>
+            <li>🛠️ Maintenance — Reliable After-Sales Support</li>
+          </ul>
+          <a class="mini-btn"
+             href="https://wa.me/201019513179?text=Hello, I scanned your QR code at AFROPLAST 2027 and I'm interested in your Automation solutions (PLC, HMI, Inverters, Servo, Control Panels). Please share more details.%0A%0AName:%0ACompany:">
+            💬 WhatsApp — Automation
+          </a>
+        </div>
+      </div>
+
+
+      <!-- ---------- زر 2: Electronics (بيتفتح) ---------- -->
+      <div class="btn" onclick="togglePanel(this)">
+        <div class="circle">⚡</div>
+        <div class="text"><b>Electronics</b><span>Repair · Maintenance · Supply</span></div>
+        <div class="arrow">›</div>
+      </div>
+      <div class="panel">
+        <div class="panel-content">
+          <div class="panel-title">🔧 Repair</div>
+          <p dir="ltr" style="text-align:right;">
+            Diagnosis, repair and testing of industrial electronics (PLC, HMI, VFD, PCB, Power Supply) — real load testing before delivery. Not every faulty device needs replacement.
+          </p>
+
+         
+          <a class="mini-btn"
+             href="https://wa.me/201109940170?text=Hello, I scanned your QR code at AFROPLAST 2027 and I'm interested in your Electronics repair and supply services. Please share more details.%0A%0AName:%0ACompany:">
+            💬 WhatsApp — Electronics
+          </a>
+        </div>
+      </div>
+
+
+      <!-- ---------- زر 3: Facebook (لينك مباشر) ---------- -->
+      <a class="btn" href="https://web.facebook.com/I.P.MAutomation" target="_blank">
+        <div class="circle">📘</div>
+        <div class="text"><b>Facebook Page</b><span>Follow us for the latest news & services</span></div>
+        <div class="arrow">›</div>
+      </a>
+
+
+      <!-- ---------- زر 4: WhatsApp (لينك مباشر) ---------- -->
+      <a class="btn"
+         href="https://wa.me/201099239832?text=Hello I.P.M Automation team, I scanned your QR code at AFROPLAST 2027 and would like to learn more about your services.%0A%0AName:%0ACompany:">
+        <div class="circle">💬</div>
+        <div class="text"><b>WhatsApp</b><span>Chat with us directly</span></div>
+        <div class="arrow">›</div>
+      </a>
+
+
+      <!-- ---------- زر 5: Videos (بيتفتح) ----------
+           عشان تضيف فيديو: انسخ بلوك <div class="video-box"> كامل والصقه تحته،
+           وغيّر poster و src والعنوان. -->
+      <div class="btn" onclick="togglePanel(this)">
+        <div class="circle">🎥</div>
+        <div class="text"><b>Our Videos</b><span>Watch our work and reels</span></div>
+        <div class="arrow">›</div>
+      </div>
+      <div class="panel">
+        <div class="panel-content">
+          <div class="videos">
+
+            <div class="video-box">
+              <video controls playsinline preload="none" poster="images/poster1.jpg" src="videos/video1.mp4"></video>
+              <div class="video-title">Meet I.P.M Electronics</div>
+            </div>
+
+            <div class="video-box">
+              <video controls playsinline preload="none" poster="images/poster2.jpg" src="videos/video2.mp4"></video>
+              <div class="video-title">Your Device Journey In Our Lab</div>
+            </div>
+
+            <div class="video-box">
+              <video controls playsinline preload="none" poster="images/poster3.jpg" src="videos/video3.mp4"></video>
+              <div class="video-title">Repair or Replace?</div>
+            </div>
+
+            <div class="video-box">
+              <video controls playsinline preload="none" poster="images/poster4.jpg" src="videos/video4.mp4"></video>
+              <div class="video-title">Not Every Faulty Device Needs Replacing</div>
+            </div>
+
+          </div>
+          <a class="mini-btn" href="https://web.facebook.com/I.P.MAutomation/videos" target="_blank">
+            📘 Watch all videos on Facebook
+          </a>
+        </div>
+      </div>
+
+
+      <!-- ---------- زر 6: الموقع (لينك مباشر) ---------- -->
+      <a class="btn" href="https://www.ipmautomation.com" target="_blank">
+        <div class="circle">🌐</div>
+        <div class="text"><b>Our Website</b><span>www.ipmautomation.com</span></div>
+        <div class="arrow">›</div>
+      </a>
+
+    </div>
+
+    <!-- الفوتر -->
+    <div class="footer">
+      Electronics Department — Repair • Maintenance • Testing • Supply<br>
+      <span style="direction:ltr; unicode-bidi:isolate; display:inline-block;">+20 1099239832</span>
+      &nbsp;|&nbsp; www.ipmautomation.com
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
